@@ -1,0 +1,37 @@
+const poi={"Ferry Terminal": [[-1195, -1137]], "Harbor": [[217, 1553], [242, -1487]], "Fishing Village": [[-585, 1390], [1366, -478], [-43, 1218]], "Desert Military Base": [[1269, 518]], "Arctic Research Base": [[-159, -1080]], "Launch Site": [[467, 229]], "Powerplant": [[512, -730]], "Water Treatment Plant": [[-451, 778]], "Apartments Complex": [[-872, -501]], "Bandit Town": [[219, -51]], "Nuclear Missile Silo": [[1373, 1092]], "Compound": [[287, 949]], "Excavator": [[998, 956]], "Junkyard": [[-953, 850]], "Stables": [[-906, 1189], [-420, 23]], "Airfield": [[-426, -519]], "Radtown Small": [[274, -1031]], "Mining Quarry": [[821, -1340], [1150, 1531], [1301, 65]], "Satellite Dish": [[-700, -848]], "Sphere Tank": [[59, 211]], "Military Tunnel": [[1037, -451]], "Water Well": [[-906, -48], [-994, 662], [-1340, -709], [-1477, 137], [-673, 316], [781, -422], [-1116, -388], [-968, -764], [-1112, 286], [-79, -220]], "Jungle Ziggurat": [[-1065, -590]], "Jungle Ruins": [[-717, 517], [-1100, -3], [-1375, 374]], "Swamp": [[-267, 377], [-922, -1014]], "Ice Lake": [[1147, -1512], [-519, -1036], [803, -719]], "Warehouse": [[436, 743], [-1092, -893]], "Gas Station": [[-1047, -246], [478, -1065]], "Supermarket": [[-1071, 518], [236, -455]], "Cave Medium Hard": [[653, 810]], "Cave Large Medium": [[-1401, 807]], "Cave Medium Medium": [[-1001, -1229]], "Cave Medium Easy": [[0, -502]], "Cave Small Easy": [[-186, 598], [963, 10]], "Cave Small Hard": [[-1445, -206]], "Cave Large Sewers Hard": [[855, -1193]], "Cave Small Medium": [[-335, 1361]], "Underwater Lab": [[-136, -1785]], "Oilrig": [[2204, -2029], [2199, 1751]], "Lighthouse": [[-936, -1558], [-1124, 1458]]}
+function advice(n){
+const lines={
+'Ferry Terminal':['Usa le rampe del terminal per orientarti tra banchine e magazzini.','Use the terminal ramps to navigate between docks and warehouses.'],
+Harbor:['Due porti su coste opposte. Esplora i container e tieni libera una via verso il mare.','Two ports on opposite coasts. Check the containers and keep a route back to sea.'],
+'Fishing Village':['Punto di partenza per le uscite in mare. Organizza il viaggio in barca prima dell’immersione.','A starting point for sea runs. Plan your boat trip before diving.'],
+'Desert Military Base':['Muoviti al riparo dei mezzi e controlla i soldati prima di attraversare il campo.','Use the vehicles as cover and check for soldiers before crossing the camp.'],
+'Arctic Research Base':['Porta vestiti caldi e alterna ripari interni e tratti esposti sulla neve.','Bring warm gear and move between shelters across the snow.'],
+'Launch Site':['Lo spazio attorno alla rampa è esposto. Ascolta il Bradley prima di attraversare.','The launch pad is exposed. Listen for Bradley before crossing.'],
+Powerplant:['Studia le vie tra gli impianti e preparati alle radiazioni.','Learn the paths between buildings and prepare for radiation.'],
+'Water Treatment Plant':['Passa dalle vasche agli edifici industriali controllando le passerelle.','Watch the walkways as you move from tanks into the industrial buildings.'],
+'Apartments Complex':['Controlla finestre e pianerottoli prima di salire.','Check windows and landings before climbing.'],
+'Bandit Town':['Organizza gli scambi e prepara la prossima uscita.','Trade supplies and plan your next run.'],
+'Nuclear Missile Silo':['Una discesa in spazi stretti. Copri la retroguardia a ogni piano.','A close-quarters descent. Cover your rear on every floor.'],
+Compound:['L’avamposto commerciale dove rifornirti tra due spedizioni.','A trading outpost where you can restock between expeditions.'],
+Excavator:['Porta diesel per l’estrazione e difendi i punti di raccolta.','Bring diesel for extraction and guard the collection points.'],
+Junkyard:['Esplora la discarica e sposta i rottami con la gru.','Explore the scrapyard and move wrecks with the crane.'],
+Stables:['Cerca una cavalcatura per viaggiare via terra.','Find a mount for overland trips.'],
+Airfield:['Gli hangar si affacciano sulla pista. Evita di attraversarla senza copertura.','Hangars overlook the runway. Avoid crossing it without cover.'],
+'Radtown Small':['Controlla le rovine e monitora le radiazioni.','Check the ruins and watch your radiation exposure.'],
+'Mining Quarry':['Porta carburante per estrarre risorse e sorveglia la macchina.','Bring fuel to extract resources and guard the machine.'],
+'Satellite Dish':['Le parabole sono visibili da lontano. Controlla chi ti segue prima di salire.','The dishes are visible from afar. Check for pursuers before climbing.'],
+'Sphere Tank':['Sali lungo la struttura esterna per raggiungere la sommità della cupola.','Climb the exterior structure to reach the top of the Dome.'],
+'Military Tunnel':['Porta cure e munizioni per gli scontri ravvicinati con gli scienziati.','Bring meds and ammunition for close encounters with scientists.'],
+'Water Well':['Una tappa per fare scorta di acqua.','A stop to refill your water supply.'],
+'Jungle Ziggurat':['Usa le terrazze per osservare la giungla.','Use the terraces to scout the jungle.'],
+'Jungle Ruins':['Cerca passaggi tra vegetazione e rovine.','Look for paths through vegetation and ruins.'],
+Swamp:['La vegetazione nasconde i movimenti. Ascolta i passi nell’acqua.','Vegetation hides movement. Listen for footsteps in water.'],
+'Ice Lake':['Terreno aperto e ghiacciato con poche coperture.','An open frozen surface with little cover.'],
+Warehouse:['Controlla le aperture prima di entrare nel magazzino.','Check the entrances before moving inside the warehouse.'],
+'Gas Station':['Un punto di riferimento per chi segue la strada. Controlla il retro.','A landmark for road runs. Check behind the station.'],
+Supermarket:['Cerca provviste tra gli scaffali e controlla il parcheggio.','Look for supplies on shelves and watch the car park.'],
+'Underwater Lab':['Prepara ossigeno e individua un accesso prima di immergerti.','Pack oxygen and locate an entrance before diving.'],
+Oilrig:['Due piattaforme oltre la costa. Prepara la barca e controlla le scale di accesso.','Two offshore rigs. Prepare a boat and watch the access ladders.'],
+Lighthouse:['Usa il faro come riferimento per rientrare dal mare.','Use the beacon as a landmark on your way back to shore.']}
+return t(...(lines[n]||['Porta luce, controlla i dislivelli e verifica lo spazio per le fondamenta.','Bring a light, check drops and check the space for foundations.']))
+}
